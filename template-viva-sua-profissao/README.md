@@ -27,15 +27,16 @@ Template inicial da disciplina **Administração de Websites** (Curso Técnico e
 
 - **Nunca** use barra `/` no início de links ou imagens (use `css/style.css` e não `/css/style.css`).
 - Nomeie imagens e arquivos sempre em **letras minúsculas, sem espaços e sem acentos** (ex.: `banner-principal.png`).
+  
 AULA 30/11
 Analise de Requisitos
 Persona
-1 - Estudantes do ensino médio 16/17 anos
-Duvida: Conhecer sobre essa essa area de desenvolvedor front end e saber onde pode trabalhar
-Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/index.html
-2 - Iniciantes na área da tecnologia
-Duvida: Esta querendo escolher qual melhor área de TI, habilidades que precisa desenvolver e como funciona o mercado de trabalho do desenvolvedor front end.
-Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/pages/habilidades.html
+1.Estudantes do ensino médio 16/17 anos
+- Duvida: Conhecer sobre essa essa area de desenvolvedor front end e saber onde pode trabalhar
+- Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/index.html
+2.Iniciantes na área da tecnologia
+- Duvida: Esta querendo escolher qual melhor área de TI, habilidades que precisa desenvolver e como funciona o mercado de trabalho do desenvolvedor front end.
+- Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/pages/habilidades.html
 Especificação Técnica: RF, RNF e RN
 RF02 - O usuário poder visualizar as imagens do site (elas precisam carregar e ter boa qualidade).
 RF03 - O usuario precisa conseguir preencher o formulário para receber o ebook grátis.
