@@ -37,12 +37,13 @@ Analise de Requisitos
 - Iniciantes na área da tecnologia
 - Duvida: Esta querendo escolher qual melhor área de TI, habilidades que precisa desenvolver e como funciona o mercado de trabalho do desenvolvedor front end.
 - Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/pages/habilidades.html
-- Especificação Técnica: RF, RNF e RN
-
-- Divisão de Funções:
-- Laura Beatriz: Front-End e Back-End
-- Ketlen Santiago: A definir
+- 
+- Especificação Técnica: RF, RNF e RN:
 - RF02 - O usuário poder visualizar as imagens do site (elas precisam carregar e ter boa qualidade).
 - RF03 - O usuario precisa conseguir preencher o formulário para receber o ebook grátis.
 - RNF02 - Todas as imagens do site devem ter ALT(descrições alternativas) para pessoas com deficiência.
 - RN01 - O site funciona exclusivamente como um guia para quem quer conhecer sobre a carreia de um desenvolvedor Front-End.
+
+- Divisão de Funções:
+- Laura Beatriz: Front-End e Back-End
+- Ketlen Santiago: A definir
