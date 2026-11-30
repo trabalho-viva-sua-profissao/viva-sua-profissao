@@ -30,7 +30,7 @@ Template inicial da disciplina **Administração de Websites** (Curso Técnico e
   
 AULA 30/11
 Analise de Requisitos
-- Persona
+- Persona:
 - Estudantes do ensino médio 16/17 anos
 - Duvida: Conhecer sobre essa essa area de desenvolvedor front end e saber onde pode trabalhar
 - Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/index.html
