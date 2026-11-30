@@ -32,7 +32,7 @@ AULA 30/11
 Analise de Requisitos
 - Persona:
 - Estudantes do ensino médio 16/17 anos
-- Duvida: Conhecer sobre essa essa area de desenvolvedor front end e saber onde pode trabalhar
+- Duvida: Conhecer sobre essa area de desenvolvedor front end e saber onde pode trabalhar
 - Onde achar: https://trabalho-viva-sua-profissao.github.io/viva-sua-profissao/template-viva-sua-profissao/index.html
 - Iniciantes na área da tecnologia
 - Duvida: Esta querendo escolher qual melhor área de TI, habilidades que precisa desenvolver e como funciona o mercado de trabalho do desenvolvedor front end.
