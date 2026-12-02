@@ -46,4 +46,4 @@ Analise de Requisitos
   
 - Divisão de Funções:
 - Laura Beatriz: Front-End e Back-End
-- Ketlen Santiago: A definir
+- Ketlen Santiago: Experiencia (UX/UI) e conteúdo
