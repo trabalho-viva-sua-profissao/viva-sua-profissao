@@ -47,3 +47,16 @@ Analise de Requisitos
 - Divisão de Funções:
 - Laura Beatriz: Front-End e Back-End
 - Ketlen Santiago: Experiencia (UX/UI) e conteúdo
+
+
+- aula 04/12
+- mapa do site
+-                                        (0-inicio)
+- (1-habilidades e mercado)            (2-materias e book)              (3-sobre o projeto)
+- 0-(dia a dia,Atividade Principal,Ferramentas Utilizadas, Onde Pode Trabalhar)
+- 1-(Habilidades, Formação & Mercado em Front-End / Habilidades Técnicas / Habilidades Comportamentais/ Trilha Recomendada de Primeiros Passos)
+- 2-(Materiais de apoio para iniciantes / Guia Rápido: Primeiros Passos em Front-End / Receba o E-book Gratuitamente / Esboço de Landing Page)
+- 3-(estrutura de Navegação Mapa do Site / Arquitetura do Site )
+
+
+
