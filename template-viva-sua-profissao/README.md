@@ -50,7 +50,7 @@ Analise de Requisitos
 
 
 - aula 04/12
-- mapa do site
+- mapa do site parte 1
 -                                        (0-inicio)
 - (1-habilidades e mercado)            (2-materias e book)              (3-sobre o projeto)
 - 0-(dia a dia,Atividade Principal,Ferramentas Utilizadas, Onde Pode Trabalhar)
@@ -58,5 +58,47 @@ Analise de Requisitos
 - 2-(Materiais de apoio para iniciantes / Guia Rápido: Primeiros Passos em Front-End / Receba o E-book Gratuitamente / Esboço de Landing Page)
 - 3-(estrutura de Navegação Mapa do Site / Arquitetura do Site )
 
+- diagrama de Casos de Uso (UML) parte 2
+- Sistema: Viva Sua Profissão
 
+- Ator 1 Visitante/Estudante
+- Acessar a página inicial
+- Explorar áreas profissionais
+- Consultar informações sobre profissões
+- Visualizar habilidades
+- Acessar materiais disponíveis
+- Baixar e-book
+- Enviar formulário de contato
 
+- Ator 2 Editor de Conteúdo
+- Criar publicações
+- Editar conteúdos
+- Atualizar informações das profissões
+- Adicionar materiais ao site
+
+- Ator 3 Administrador
+- Gerenciar usuários
+- Gerenciar páginas do site
+- Gerenciar publicações
+- Configurar o site
+
+- parte 3 Fluxograma de Processo
+  
+- Processo: Acesso e download do e-book
+- O visitante acessa a página inicial do site
+- Clica no banner de divulgação
+- É direcionado para a Landing Page
+- Visualiza as informações sobre o e-book
+- Clica no botão de download
+- O sistema verifica se o acesso está disponível
+
+- Decisão: O download está disponível?
+- Sim: o sistema libera o download do e-book e apresenta uma confirmação
+- Não: o sistema informa que o download não está disponível e orienta o visitante a tentar novamente
+- O visitante realiza o download e pode retornar à página inicial
+  
+- Símbolos
+- Oval: início e fim.
+- Retângulo: ação ou processo.
+- Losango: decisão (Sim/Não
+- Setas: indicam a direção
