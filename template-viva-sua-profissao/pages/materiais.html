@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>E-book e Materiais Front-End | Viva Sua Profissão</title>
-  <meta name="description" content="Acesse o resumo do guia gratuito, banner de divulgação e materiais iniciais para quem quer começar em Desenvolvimento Front-End.">
+  <title>E-book e Materiais de Front-End | Viva Sua Profissão</title>
+  <meta name="description" content="Baixe o guia gratuito Primeiros Passos em Front-End, veja os capítulos do e-book e sites gratuitos para estudar HTML, CSS e JavaScript em português.">
+  <!-- GitHub Pages: use sempre caminhos relativos (sem barra / no início) -->
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
   <header class="topo">
     <div class="container">
       <a href="../index.html" class="logo">Viva Sua <span>Profissão</span></a>
@@ -17,7 +17,6 @@
           <li><a href="../index.html">Início</a></li>
           <li><a href="habilidades.html">Habilidades &amp; Mercado</a></li>
           <li><a href="materiais.html" class="ativo">Materiais &amp; E-book</a></li>
-          <li><a href="sobre.html">Sobre o Projeto</a></li>
         </ul>
       </nav>
     </div>
@@ -26,9 +25,9 @@
   <main>
     <section class="cabecalho-pagina">
       <div class="container">
-        <h1>Conteúdo Multimídia, Banner &amp; E-book</h1>
+        <h1>Materiais &amp; E-book Gratuito</h1>
         <p>
-          Materiais de apoio para iniciantes; antes de baixar o guia, revise as
+          Guia para iniciantes e indicações de estudo. Antes de baixar, veja as
           <a href="habilidades.html">habilidades necessárias em Front-End</a>.
         </p>
       </div>
@@ -37,13 +36,12 @@
     <section class="secao">
       <div class="container">
         <h2>Banner de Divulgação do Portal</h2>
-        <p class="subtitulo"></p>
-
-        <div class="caixa-banner">
+        <p class="subtitulo">Clique no banner para ir à página de download do e-book.</p>
+        <a href="landing.html" class="banner-link">
           <img src="../img/banner-carreira-front-end.jpg"
-               alt="Banner horizontal sobre a carreira em Desenvolvimento Front-End com elementos de código e interface web"
-               loading="lazy">
-        </div>
+               alt="Banner: comece sua carreira em Front-End. Clique para baixar o guia gratuito"
+               width="1200" height="400" loading="lazy">
+        </a>
       </div>
     </section>
 
@@ -51,32 +49,36 @@
       <div class="container">
         <div class="grid-duas-colunas">
           <article class="card">
-            <span class="etiqueta">Proposta de E-book Curto</span>
+            <span class="etiqueta">E-book Curto • PDF • 9 páginas</span>
             <h2>Guia Rápido: Primeiros Passos em Front-End</h2>
             <img src="../img/capa-ebook-front-end.jpg"
-                 alt="Capa do guia rápido Primeiros Passos em Front-End para estudantes e iniciantes"
-                 loading="lazy">
-            <p>Resumo dos capítulos pensados para estudantes e iniciantes:</p>
+                 alt="Capa do guia Primeiros Passos em Front-End para estudantes e iniciantes"
+                 width="900" height="1273" loading="lazy" style="max-width:240px;margin:12px 0">
+            <p>O que você encontra em cada capítulo:</p>
             <ul class="lista-simples">
-              <li><strong>Capítulo 1:</strong> Como funciona a web e o papel do Front-End</li>
-              <li><strong>Capítulo 2:</strong> Erros comuns de quem começa em HTML e CSS</li>
-              <li><strong>Capítulo 3:</strong> Checklist de ferramentas gratuitas e primeiro projeto</li>
+              <li><strong>Capítulo 1:</strong> Como a web funciona e o papel do Front-End</li>
+              <li><strong>Capítulo 2:</strong> A rotina de quem trabalha com Front-End</li>
+              <li><strong>Capítulo 3:</strong> Habilidades e trilha de estudos</li>
+              <li><strong>Capítulo 4:</strong> Erros comuns de quem começa em HTML e CSS</li>
+              <li><strong>Capítulo 5:</strong> O mercado de trabalho</li>
+              <li><strong>Capítulo 6:</strong> Checklist de ferramentas e primeiro projeto</li>
             </ul>
+            <p style="margin-top:16px">
+              <a href="landing.html" class="btn btn-primario">Receber o E-book Gratuito</a>
+            </p>
           </article>
 
           <article class="card">
-            <span class="etiqueta">Esboço de Landing Page</span>
-            <h2>Receba o E-book Gratuitamente</h2>
-            <p>Simulação visual de formulário de captura (site estático — sem envio real ao banco de dados):</p>
-            <form class="form-simulado" onsubmit="alert('Exemplo visual de Landing Page! Em um site estático no GitHub Pages não há banco de dados ativo.'); return false;">
-              <label for="nome">Seu nome</label>
-              <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
-
-              <label for="email">Seu melhor e-mail</label>
-              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
-
-              <button type="submit" class="btn btn-primario">Solicitar Guia Introdutório</button>
-            </form>
+            <span class="etiqueta">Estudo Gratuito</span>
+            <h2>Onde Estudar sem Pagar</h2>
+            <p>Sites e cursos abertos para praticar HTML, CSS e JavaScript:</p>
+            <ul class="lista-simples">
+              <li><a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener noreferrer">MDN Web Docs em português</a>: referência de HTML, CSS e JavaScript</li>
+              <li><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>: exercícios práticos passo a passo</li>
+              <li><a href="https://www.cursoemvideo.com/" target="_blank" rel="noopener noreferrer">Curso em Vídeo</a>: cursos de HTML e CSS em português</li>
+              <li><a href="https://roadmap.sh/frontend" target="_blank" rel="noopener noreferrer">Roadmap de Front-End</a>: mapa visual do que aprender</li>
+            </ul>
+            <p>Depois de estudar, confira a <a href="habilidades.html#mercado">seção de mercado de trabalho</a> para planejar os próximos passos.</p>
           </article>
         </div>
       </div>
@@ -87,8 +89,6 @@
     <div class="container">
       <p>Projeto <strong>Viva Sua Profissão</strong> — Curso Técnico em Desenvolvimento de Sistemas (Proz Educação)</p>
       <p class="creditos">Desenvolvido pelo Grupo: Laura Beatriz Oliveira Souza, Ketlen Santiago de Sousa</p>
-
-      </p>
     </div>
   </footer>
 

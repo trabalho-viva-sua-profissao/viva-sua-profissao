@@ -3,15 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- AULA 4 (SEO): Personalizem o título e a descrição pensando em como alguém buscaria essa profissão no Google -->
-  <title>Viva Sua Profissão | Desenvolvedor(a) Front-End</title>
-  <meta name="description" content="Guia prático para iniciantes sobre a carreira de Desenvolvedor(a) Front-End: rotina, ferramentas, mercado e materiais gratuitos.">
-  <!-- ATENÇÃO GITHUB PAGES: Sempre usem caminhos relativos (sem barra / no início) -->
+  <title>Carreira Front-End: como começar | Viva Sua Profissão</title>
+  <meta name="description" content="Guia para iniciantes sobre a carreira de Desenvolvedor(a) Front-End: rotina, habilidades, mercado de trabalho e e-book gratuito para começar.">
+  <!-- GitHub Pages: use sempre caminhos relativos (sem barra / no início) -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
   <header class="topo">
     <div class="container">
       <a href="index.html" class="logo">Viva Sua <span>Profissão</span></a>
@@ -20,13 +17,11 @@
           <li><a href="index.html" class="ativo">Início</a></li>
           <li><a href="pages/habilidades.html">Habilidades &amp; Mercado</a></li>
           <li><a href="pages/materiais.html">Materiais &amp; E-book</a></li>
-          <li><a href="pages/sobre.html">Sobre o Projeto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- SEÇÃO PRINCIPAL (HERO) -->
   <main>
     <section class="hero">
       <div class="container">
@@ -38,19 +33,21 @@
         </p>
         <div class="botoes-hero">
           <a href="pages/habilidades.html" class="btn btn-primario">Ver Habilidades Necessárias</a>
-          <a href="pages/materiais.html" class="btn btn-secundario">Baixar Guia / E-book</a>
+          <a href="pages/landing.html" class="btn btn-secundario">Baixar o E-book Grátis</a>
         </div>
       </div>
     </section>
 
-    <!-- RESUMO EM CARDS (3 COLUNAS RESPONSIVAS) -->
     <section class="secao">
       <div class="container">
         <h2>O que faz esse profissional no dia a dia?</h2>
-        <p class="subtitulo">Veja os pontos principais da rotina voltada a quem está começando na área.</p>
-        <img src="img/rotina-desenvolvedor-front-end.jpg" 
-            alt="Estação de trabalho de desenvolvimento front-end com código na tela e visualização de página web"
-            loading="lazy">
+        <p class="subtitulo">
+          Veja os pontos principais da rotina de quem está começando na área. Para saber o que estudar,
+          confira as <a href="pages/habilidades.html">habilidades técnicas e comportamentais</a>.
+        </p>
+        <img class="imagem-secao" src="img/rotina-desenvolvedor-front-end.jpg"
+             alt="Rotina de um dia de trabalho em front-end: planejar, programar, testar e publicar, com editor de código, navegador e celular"
+             width="1200" height="630" loading="lazy">
         <div class="grid-cards">
           <article class="card">
             <h3>1. Atividade Principal</h3>
@@ -64,29 +61,40 @@
 
           <article class="card">
             <h3>3. Onde Pode Trabalhar</h3>
-            <p>Pode atuar em agências digitais, empresas de tecnologia, startups, e-commerces ou como freelancer, inclusive em modelos remotos.</p>
+            <p>Pode atuar em agências digitais, empresas de tecnologia, startups, e-commerces ou como freelancer, inclusive em modelos remotos. Veja mais sobre o <a href="pages/habilidades.html">mercado de trabalho</a>.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CHAMADA PARA REDE SOCIAL (AULA 9) -->
+    <section class="secao secao-cinza">
+      <div class="container">
+        <h2>Guia gratuito para quem está começando</h2>
+        <p class="subtitulo">Clique no banner para ir à página de download do e-book Primeiros Passos em Front-End.</p>
+        <a href="pages/landing.html" class="banner-link">
+          <img src="img/banner-carreira-front-end.jpg"
+               alt="Banner: comece sua carreira em Front-End. Clique para baixar o guia gratuito"
+               width="1200" height="400" loading="lazy">
+        </a>
+      </div>
+    </section>
+
     <section class="secao secao-destaque">
       <div class="container">
-        <h2>Acompanhe nossas dicas nas redes sociais</h2>
+        <h2>Pronto para dar o primeiro passo?</h2>
         <p>
-          Na Aula 9, o grupo vai criar uma publicação para rede social divulgando esta página e colocar o link ou prévia aqui.
+          O e-book reúne como a web funciona, a trilha de estudos, os erros mais comuns de quem começa
+          e um checklist de ferramentas gratuitas.
         </p>
-        <a href="pages/materiais.html" class="btn btn-primario">Acessar Materiais Exclusivos</a>
+        <a href="pages/landing.html" class="btn btn-primario">Receber o E-book Gratuito</a>
       </div>
     </section>
   </main>
 
-  <!-- RODAPÉ -->
   <footer class="rodape">
     <div class="container">
       <p>Projeto <strong>Viva Sua Profissão</strong> — Curso Técnico em Desenvolvimento de Sistemas (Proz Educação)</p>
-      <p class="creditos">Desenvolvido pelo Grupo: Laura Beatriz Oliveira Souza, Ketlen Santiago de Souza</p>
+      <p class="creditos">Desenvolvido pelo Grupo: Laura Beatriz Oliveira Souza, Ketlen Santiago de Sousa</p>
     </div>
   </footer>
 

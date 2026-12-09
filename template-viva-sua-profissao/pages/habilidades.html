@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Habilidades Front-End e Mercado | Viva Sua Profissão</title>
-  <meta name="description" content="Veja habilidades técnicas e comportamentais, trilha de estudos e mercado de trabalho para Desenvolvedor Front-End iniciante.">
+  <title>Habilidades e Mercado Front-End | Viva Sua Profissão</title>
+  <meta name="description" content="Veja as habilidades técnicas e comportamentais, a trilha de estudos e como funciona o mercado de trabalho para quem quer ser dev front-end iniciante.">
+  <!-- GitHub Pages: use sempre caminhos relativos (sem barra / no início) -->
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
   <header class="topo">
     <div class="container">
       <a href="../index.html" class="logo">Viva Sua <span>Profissão</span></a>
@@ -17,7 +17,6 @@
           <li><a href="../index.html">Início</a></li>
           <li><a href="habilidades.html" class="ativo">Habilidades &amp; Mercado</a></li>
           <li><a href="materiais.html">Materiais &amp; E-book</a></li>
-          <li><a href="sobre.html">Sobre o Projeto</a></li>
         </ul>
       </nav>
     </div>
@@ -28,8 +27,8 @@
       <div class="container">
         <h1>Habilidades, Formação &amp; Mercado em Front-End</h1>
         <p>
-          O que estudar e praticar para começar na área, com apoio dos
-          <a href="materiais.html">materiais e do guia gratuito</a> do portal.
+          O que estudar, como evoluir na carreira e onde atuar. Para aprofundar, baixe o
+          <a href="landing.html">e-book gratuito do portal</a>.
         </p>
       </div>
     </section>
@@ -44,6 +43,7 @@
               <li>CSS3 moderno, Flexbox, Grid e design responsivo para celular e desktop</li>
               <li>JavaScript básico e lógica de programação para interatividade na tela</li>
               <li>Git e GitHub para versionar código e publicar projetos</li>
+              <li>Noções de acessibilidade e SEO, como textos alternativos e títulos bem organizados</li>
             </ul>
           </article>
 
@@ -62,9 +62,9 @@
     <section class="secao secao-cinza">
       <div class="container">
         <h2>Trilha Recomendada de Primeiros Passos</h2>
-        <img src="../img/trilha-estudos-front-end.jpg"
-             alt="Diagrama visual da trilha de aprendizado em front-end: HTML, CSS, JavaScript e Portfólio"
-             loading="lazy">
+        <img class="imagem-secao" src="../img/trilha-estudos-front-end.jpg"
+             alt="Trilha de estudos em front-end: HTML, CSS, JavaScript, Git e GitHub e Portfólio"
+             width="1200" height="500" loading="lazy">
         <div class="grid-cards">
           <article class="card">
             <h3>Passo 1: Base Escolar e Lógica</h3>
@@ -76,9 +76,57 @@
           </article>
           <article class="card">
             <h3>Passo 3: Entrada no Mercado</h3>
-            <p>Busque vagas de estágio ou desenvolvedor júnior, acompanhando a <a href="sobre.html">arquitetura do projeto</a> e boas práticas da área.</p>
+            <p>Busque vagas de estágio ou desenvolvedor júnior. Veja a seguir como o mercado funciona e use os <a href="materiais.html">materiais gratuitos de estudo</a>.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="secao" id="mercado">
+      <div class="container">
+        <h2>Mercado de Trabalho</h2>
+        <p class="subtitulo">Quase todo setor que tem site, aplicativo ou sistema online precisa de quem construa a interface.</p>
+        <div class="grid-cards">
+          <article class="card">
+            <h3>Onde Atuar</h3>
+            <ul class="lista-simples">
+              <li>Agências digitais</li>
+              <li>Empresas de tecnologia e startups</li>
+              <li>E-commerces e lojas virtuais</li>
+              <li>Freelancer e trabalho remoto</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Como a Carreira Evolui</h3>
+            <ul class="lista-simples">
+              <li><strong>Estágio:</strong> aprende com apoio da equipe</li>
+              <li><strong>Júnior:</strong> entrega tarefas com orientação</li>
+              <li><strong>Pleno:</strong> trabalha com autonomia</li>
+              <li><strong>Sênior:</strong> orienta o time e decide soluções</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>O que Ajuda a Ser Contratado(a)</h3>
+            <ul class="lista-simples">
+              <li>Projetos publicados e links funcionando</li>
+              <li>GitHub organizado, com README claro</li>
+              <li>Fundamentos sólidos de HTML, CSS e JavaScript</li>
+              <li>Boa comunicação com a equipe</li>
+            </ul>
+          </article>
+        </div>
+        <p class="legenda">
+          Em equipes pequenas, a mesma pessoa costuma cuidar de código, design e publicação; em empresas grandes, há especialistas
+          em cada área. Salários variam conforme região, empresa e experiência: consulte sites de vagas e pesquisas atualizadas.
+        </p>
+      </div>
+    </section>
+
+    <section class="secao secao-destaque">
+      <div class="container">
+        <h2>Quer um guia para começar?</h2>
+        <p>Baixe o e-book gratuito com a trilha de estudos, os erros comuns de iniciantes e um primeiro projeto para praticar.</p>
+        <a href="landing.html" class="btn btn-primario">Baixar o E-book Gratuito</a>
       </div>
     </section>
   </main>
