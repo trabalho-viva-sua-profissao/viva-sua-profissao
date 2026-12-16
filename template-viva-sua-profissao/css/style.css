@@ -140,8 +140,9 @@ img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
 /* Prints das páginas internas (GitHub, LinkedIn, Kanban, WordPress) mais compactos */
 .secao .container img.imagem-secao {
   display: block;
-  max-width: 1000px;
+  max-width: 1200px;
   width: 100%;
-  height: auto;
+  max-height: 600px;
+  height: 100%;
   margin: 20px auto 28px;
 }
