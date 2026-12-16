@@ -145,3 +145,17 @@ img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
   height: 500px;
   margin: 20px auto 28px;
 }
+
+@media (max-width: 768px) {
+  /* Na home, evita que a imagem fique alta demais e corte muito nas laterais no celular */
+  .imagem-panoramica {
+    max-height: 210px;
+    margin-top: 16px;
+  }
+
+  /* Nas páginas internas, garante largura limpa e sem bordas estourando no celular */
+  .secao .container img.imagem-secao {
+    max-width: 100%;
+    margin: 16px auto 20px;
+  }
+}
