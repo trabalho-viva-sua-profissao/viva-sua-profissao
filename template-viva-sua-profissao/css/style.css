@@ -127,17 +127,21 @@ img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
   }
 }
 
-/* Imagem panorâmica na home, acompanhando a proporção do banner */
+/* Imagem panorâmica na home: acompanha a largura do texto dentro do .container */
 .imagem-panoramica {
+  display: block;
   width: 100%;
+  max-width: 100%;
   max-height: 360px;
   object-fit: cover;
   margin-top: 20px;
 }
 
 /* Prints das páginas internas (GitHub, LinkedIn, Kanban, WordPress) mais compactos */
-.secao > .container > .imagem-secao {
+.secao .container img.imagem-secao {
+  display: block;
   max-width: 680px;
   width: 100%;
+  height: auto;
   margin: 20px auto 28px;
 }
